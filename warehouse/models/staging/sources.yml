@@ -1,0 +1,8 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: observations
+        description: "Every non-empty cell of every JSON-stat file returned by the Eurostat API, all columns as text, tagged with source_file."
+      - name: load_manifest

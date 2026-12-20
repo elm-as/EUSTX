@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: stg_observations
+    columns:
+      - name: geo
+        tests: [not_null]
+      - name: period
+        tests: [not_null]
+      - name: obs_status
+        tests:
+          - accepted_values:
+              values: ['b', 'd', 'e', 'p', 'u', 'c', 'n', 's', 'z', 'f', 'r', 'bp', 'bd', 'de', 'ep', 'pd', 'bep']

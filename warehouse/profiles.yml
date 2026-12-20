@@ -1,0 +1,7 @@
+eustx:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('EUSTX_DUCKDB_PATH', '../data/eustx.duckdb') }}"
+      threads: 4

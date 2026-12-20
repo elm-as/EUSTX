@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: fct_unemployment
+    columns:
+      - name: geo
+        tests: [not_null]
+  - name: mart_latest
+    columns:
+      - name: geo
+        tests: [unique, not_null]
+  - name: mart_sa_tc_gap
+    columns:
+      - name: geo
+        tests: [unique]
